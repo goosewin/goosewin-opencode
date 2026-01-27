@@ -1,0 +1,36 @@
+{
+  "plugin": [
+    "opencode-openai-codex-auth",
+    "opencode-google-antigravity-auth",
+    "opencode-gemini-auth",
+    "opencode-websearch-cited"
+  ],
+  "provider": {
+    "openai": {
+      "api": "codex",
+      "name": "OpenAI",
+      "models": {
+        "gpt-5.2": {
+          "name": "GPT-5.2"
+        },
+        "o3": {
+          "name": "o3"
+        },
+        "o4-mini": {
+          "name": "o4-mini"
+        },
+        "codex-1": {
+          "name": "Codex-1"
+        }
+      }
+    },
+    "google": {
+      "options": {
+        "websearch_cited": {
+          "model": "gemini-3-pro"
+        }
+      }
+    }
+  },
+  "$schema": "https://opencode.ai/config.json"
+}
